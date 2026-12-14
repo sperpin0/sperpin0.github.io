@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Coastal Brew Cafe</title>
+
+    <!-- Link to both CSS files from Project 1 -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+</head>
+
+<body>
+
+    <!-- Website Heading -->
+    <header>
+        <h1>Coastal Brew Cafe</h1>
+        <p>Make a reservation by the sea!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <h2>Make a Reservation</h2>
+
+        <!-- JavaScript: Display current day and time -->
+        <p id="currentTime"></p>
+
+        <!-- JavaScript: Countdown -->
+        <p id="countdown"></p>
+
+        <!-- Tutorial 7: Create and format a form -->
+        <form onsubmit="submitForm(event)">
+
+            <!-- Tutorial 7: Multiple fieldsets -->
+            <fieldset>
+                <legend>Customer Information</legend>
+
+                <!-- Text input with required field and length validation -->
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                    minlength="2" maxlength="40" required>
+
+                <!-- Mobile keyboard type: email -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                    required>
+
+                <!-- Text input with pattern validation -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                    pattern="[0-9]{10}" maxlength="10"
+                    placeholder="10 digits" required>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Reservation Details</legend>
+
+                <!-- Date and time input types -->
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Reservation Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <!-- Spinner / number input -->
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests"
+                    min="1" max="10" value="2" required>
+
+                <!-- Radio buttons -->
+                <p>Where would you like to sit?</p>
+
+                <input type="radio" name="seating"
+                    value="Inside" required> Inside
+
+                <input type="radio" name="seating"
+                    value="Outside"> Outside
+
+                <!-- Range slider -->
+                <label for="rating">How excited are you to visit? (1-10)</label>
+                <input type="range" id="rating" min="1" max="10">
+
+                <!-- Selection list -->
+                <label for="drink">Favorite Drink:</label>
+                <select id="drink" name="drink">
+                    <option value="Coffee">Coffee</option>
+                    <option value="Latte">Latte</option>
+                    <option value="Iced Coffee">Iced Coffee</option>
+                    <option value="Tea">Tea</option>
+                </select>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <!-- Checkboxes -->
+                <p>What would you like with your drink?</p>
+
+                <input type="checkbox" name="extras"
+                    value="Pastry"> Pastry
+
+                <input type="checkbox" name="extras"
+                    value="Sandwich"> Sandwich
+
+                <input type="checkbox" name="extras"
+                    value="Dessert"> Dessert
+
+                <!-- Datalist and input -->
+                <label for="location">Favorite Beach:</label>
+                <input list="beaches" id="location" name="location">
+
+                <datalist id="beaches">
+                    <option value="Ocean Beach">
+                    <option value="Sunset Beach">
+                    <option value="Coastal Bay">
+                </datalist>
+
+                <!-- Text area -->
+                <label for="comments">Special Requests:</label>
+                <textarea id="comments" name="comments"
+                    rows="4" maxlength="200"
+                    placeholder="Enter any special requests here..."></textarea>
+
+            </fieldset>
+
+            <!-- Submit and reset buttons -->
+            <input type="submit" value="Submit Reservation">
+            <input type="reset" value="Cancel / Reset">
+
+        </form>
+
+    </main>
+
+    <!-- Tutorial 9: JavaScript functions -->
+
+    <script>
+
+        // Keep track of the current day and time
+        function showTime() {
+            let today = new Date();
+            document.getElementById("currentTime").innerHTML =
+                "Today is: " + today.toLocaleString();
+        }
+
+        // Call the current time function
+        showTime();
+
+        // Delay and repeat a command every second
+        setInterval(showTime, 1000);
+
+        // JavaScript alert
+        alert("Welcome to Coastal Brew Cafe!");
+
+        // Math method
+        let randomNumber = Math.floor(Math.random() * 10) + 1;
+        console.log("Your lucky number is " + randomNumber);
+
+        // Convert between text and number
+        let numberText = "25";
+        let convertedNumber = Number(numberText);
+        let convertedText = String(convertedNumber);
+
+        console.log(convertedNumber);
+        console.log(convertedText);
+
+        // Countdown function
+        let seconds = 10;
+
+        function countdown() {
+            document.getElementById("countdown").innerHTML =
+                "Reservation page countdown: " + seconds;
+
+            if (seconds > 0) {
+                seconds--;
+            }
+        }
+
+        // Run countdown every second
+        setInterval(countdown, 1000);
+
+        // Submit form function
+        function submitForm(event) {
+            event.preventDefault();
+
+            alert("Thank you! Your reservation information has been submitted.");
+        }
+
+    </script>
+
+</body>
+</html>

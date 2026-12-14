@@ -1,0 +1,93 @@
+
+/* Main Page Layout */
+main {
+    width: 90%;
+    margin: auto;
+}
+
+/* Block Elements */
+section {
+    display: block;
+}
+
+/* Floating Image */
+img {
+    float: right;
+    margin: 10px;
+}
+
+/* Grid Layout */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Relative Positioning */
+section {
+    position: relative;
+}
+
+/* Relative Positioning Example */
+h2 {
+    position: relative;
+    left: 5px;
+}
+
+/* Overflow */
+section {
+    overflow: auto;
+}
+
+/* Flexbox Layout */
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+/* Mobile Design */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 100%;
+    }
+
+    img {
+        float: none;
+        width: 100%;
+    }
+
+    nav li {
+        display: block;
+        padding: 5px;
+    }
+
+    /* Responsive flexbox navigation */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Absolute Positioning */
+.special-label {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+/* Grid Layout */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+/* Overflow */
+.description {
+    height: 80px;
+    overflow: auto;
+}
+

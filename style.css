@@ -1,0 +1,163 @@
+
+/* Website Background */
+body {
+    background-color: #eaf6fa;
+    color: #174a68;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* Main Heading */
+header {
+    background-color: #b9ddeb;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Café-style headings */
+h1,
+h2 {
+    font-family: "Playfair Display", serif;
+}
+
+/* Heading Text */
+h1 {
+    color: #174a68;
+}
+
+h2 {
+    color: #174a68;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #174a68;
+    padding: 10px;
+}
+
+/* Contextual selector: navigation list */
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style-type: none;
+    text-align: center;
+}
+
+/* Navigation Links */
+nav li {
+    display: inline;
+    margin: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Link Hover Effect */
+nav a:hover {
+    color: #e8d6b8;
+}
+/* Visited Link Effect */
+nav a:visited {
+    color: #e8d6b8;
+}
+
+/* Main Sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+}
+
+/* Paragraph Text */
+p {
+    font-size: 16px;
+}
+
+/* List Styling */
+li {
+    padding: 5px;
+}
+
+/* Image Size */
+img {
+    width: 300px;
+    max-width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #e8d6b8;
+    text-align: center;
+    padding: 15px;
+}
+
+/* First Letter Effect */
+p::first-letter {
+    font-weight: bold;
+}
+/* Attribute Selector */
+img[alt] {
+    border: 2px solid #b9ddeb;
+}
+
+
+/* Tutorial 7: Form Styling */
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+fieldset {
+    border: 2px solid #b9ddeb;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #174a68;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select, textarea {
+    margin: 8px 0;
+    padding: 8px;
+}
+
+/* Tutorial 7: Focus pseudo class for valid and invalid boxes */
+
+input:focus:valid {
+    outline: 2px solid green;
+}
+
+input:focus:invalid {
+    outline: 2px solid red;
+}
+
+textarea:focus:valid {
+    outline: 2px solid green;
+}
+
+textarea:focus:invalid {
+    outline: 2px solid red;
+}
+
+/* Form buttons */
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #174a68;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
